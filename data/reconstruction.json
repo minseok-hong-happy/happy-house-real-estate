@@ -7,7 +7,7 @@
     "url": "https://www.data.go.kr/data/15160169/fileData.do"
   },
   "sync": {
-    "lastSuccessfulAt": "2026-12-08 01:38 KST",
+    "lastSuccessfulAt": "2026-12-09 01:10 KST",
     "message": ""
   },
   "geocoding": {
@@ -4940,13 +4940,23 @@
           "areaTypeSqm": 84,
           "areaLabel": "전용 84㎡ · 약 25평",
           "representativeAreaSqm": 84.86,
-          "count": 38,
-          "averagePriceManwon": 119707,
+          "count": 39,
+          "averagePriceManwon": 120047,
           "minPriceManwon": 105000,
           "maxPriceManwon": 133000,
-          "latestPriceManwon": 131500,
-          "latestContractDate": "2026-11-14",
+          "latestPriceManwon": 133000,
+          "latestContractDate": "2026-11-25",
           "recentTransactions": [
+            {
+              "apartmentName": "장안현대홈타운(336)",
+              "buildYear": 2003,
+              "dongName": "장안동",
+              "jibun": "336",
+              "contractDate": "2026-11-25",
+              "priceManwon": 133000,
+              "areaSqm": 84.87,
+              "floor": 20
+            },
             {
               "apartmentName": "장안현대홈타운(336)",
               "buildYear": 2003,
@@ -4966,16 +4976,6 @@
               "priceManwon": 126000,
               "areaSqm": 84.78,
               "floor": 4
-            },
-            {
-              "apartmentName": "장안현대홈타운(336)",
-              "buildYear": 2003,
-              "dongName": "장안동",
-              "jibun": "336",
-              "contractDate": "2026-10-07",
-              "priceManwon": 131500,
-              "areaSqm": 84.78,
-              "floor": 15
             }
           ]
         },
@@ -12461,8 +12461,8 @@
           "areaTypeSqm": 47,
           "areaLabel": "전용 47㎡ · 약 14평",
           "representativeAreaSqm": 47.25,
-          "count": 9,
-          "averagePriceManwon": 45344,
+          "count": 10,
+          "averagePriceManwon": 45310,
           "minPriceManwon": 43500,
           "maxPriceManwon": 49400,
           "latestPriceManwon": 45700,
@@ -12483,20 +12483,20 @@
               "buildYear": 1988,
               "dongName": "우만동",
               "jibun": "28",
-              "contractDate": "2026-11-25",
-              "priceManwon": 46000,
+              "contractDate": "2026-12-02",
+              "priceManwon": 45000,
               "areaSqm": 47.25,
-              "floor": 5
+              "floor": 4
             },
             {
               "apartmentName": "우만주공1단지",
               "buildYear": 1988,
               "dongName": "우만동",
               "jibun": "28",
-              "contractDate": "2026-11-07",
+              "contractDate": "2026-11-25",
               "priceManwon": 46000,
               "areaSqm": 47.25,
-              "floor": 4
+              "floor": 5
             }
           ]
         },
