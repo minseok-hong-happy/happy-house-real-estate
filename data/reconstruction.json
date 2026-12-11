@@ -7,7 +7,7 @@
     "url": "https://www.data.go.kr/data/15160169/fileData.do"
   },
   "sync": {
-    "lastSuccessfulAt": "2026-12-11 05:33 KST",
+    "lastSuccessfulAt": "2026-12-12 06:41 KST",
     "message": ""
   },
   "geocoding": {
@@ -5026,8 +5026,8 @@
           "areaTypeSqm": 114,
           "areaLabel": "전용 114㎡ · 약 34평",
           "representativeAreaSqm": 112.78,
-          "count": 15,
-          "averagePriceManwon": 133100,
+          "count": 16,
+          "averagePriceManwon": 134094,
           "minPriceManwon": 120000,
           "maxPriceManwon": 153500,
           "latestPriceManwon": 140000,
@@ -5048,20 +5048,20 @@
               "buildYear": 2003,
               "dongName": "장안동",
               "jibun": "336",
-              "contractDate": "2026-11-18",
-              "priceManwon": 150000,
+              "contractDate": "2026-12-04",
+              "priceManwon": 149000,
               "areaSqm": 112.78,
-              "floor": 12
+              "floor": 23
             },
             {
               "apartmentName": "장안현대홈타운(336)",
               "buildYear": 2003,
               "dongName": "장안동",
               "jibun": "336",
-              "contractDate": "2026-11-14",
-              "priceManwon": 145000,
+              "contractDate": "2026-11-18",
+              "priceManwon": 150000,
               "areaSqm": 112.78,
-              "floor": 11
+              "floor": 12
             }
           ]
         },
@@ -6197,10 +6197,10 @@
         "buildYear": 1989,
         "dongName": "선부동",
         "jibun": "1069",
-        "contractDate": "2026-11-20",
-        "priceManwon": 22500,
+        "contractDate": "2026-12-04",
+        "priceManwon": 23500,
         "areaSqm": 39.27,
-        "floor": 5
+        "floor": 4
       },
       "geocodeStatus": "not_configured",
       "geocodeMessage": "NAVER Geocoding 설정 대기",
@@ -6211,14 +6211,24 @@
         {
           "areaTypeSqm": 39,
           "areaLabel": "전용 39㎡ · 약 12평",
-          "representativeAreaSqm": 39.5,
-          "count": 10,
-          "averagePriceManwon": 24555,
+          "representativeAreaSqm": 39.48,
+          "count": 11,
+          "averagePriceManwon": 24459,
           "minPriceManwon": 20000,
           "maxPriceManwon": 29000,
-          "latestPriceManwon": 22500,
-          "latestContractDate": "2026-11-20",
+          "latestPriceManwon": 23500,
+          "latestContractDate": "2026-12-04",
           "recentTransactions": [
+            {
+              "apartmentName": "군자주공10",
+              "buildYear": 1989,
+              "dongName": "선부동",
+              "jibun": "1069",
+              "contractDate": "2026-12-04",
+              "priceManwon": 23500,
+              "areaSqm": 39.27,
+              "floor": 4
+            },
             {
               "apartmentName": "군자주공10",
               "buildYear": 1989,
@@ -6238,16 +6248,6 @@
               "priceManwon": 24000,
               "areaSqm": 39.27,
               "floor": 1
-            },
-            {
-              "apartmentName": "군자주공10",
-              "buildYear": 1989,
-              "dongName": "선부동",
-              "jibun": "1069",
-              "contractDate": "2026-10-21",
-              "priceManwon": 23000,
-              "areaSqm": 39.27,
-              "floor": 5
             }
           ]
         },
