@@ -7,7 +7,7 @@
     "url": "https://www.data.go.kr/data/15160169/fileData.do"
   },
   "sync": {
-    "lastSuccessfulAt": "2026-12-16 09:55 KST",
+    "lastSuccessfulAt": "2026-12-17 20:26 KST",
     "message": ""
   },
   "geocoding": {
@@ -10667,9 +10667,9 @@
         "buildYear": 1992,
         "dongName": "호계동",
         "jibun": "570",
-        "contractDate": "2026-11-03",
-        "priceManwon": 73500,
-        "areaSqm": 84.79,
+        "contractDate": "2026-11-26",
+        "priceManwon": 81000,
+        "areaSqm": 127.57,
         "floor": 1
       },
       "geocodeStatus": "not_configured",
@@ -10725,13 +10725,23 @@
           "areaTypeSqm": 128,
           "areaLabel": "전용 128㎡ · 약 39평",
           "representativeAreaSqm": 127.57,
-          "count": 9,
-          "averagePriceManwon": 86311,
+          "count": 10,
+          "averagePriceManwon": 85780,
           "minPriceManwon": 78000,
           "maxPriceManwon": 94000,
-          "latestPriceManwon": 85000,
-          "latestContractDate": "2026-10-03",
+          "latestPriceManwon": 81000,
+          "latestContractDate": "2026-11-26",
           "recentTransactions": [
+            {
+              "apartmentName": "호계럭키",
+              "buildYear": 1992,
+              "dongName": "호계동",
+              "jibun": "570",
+              "contractDate": "2026-11-26",
+              "priceManwon": 81000,
+              "areaSqm": 127.57,
+              "floor": 1
+            },
             {
               "apartmentName": "호계럭키",
               "buildYear": 1992,
@@ -10751,16 +10761,6 @@
               "priceManwon": 94000,
               "areaSqm": 127.57,
               "floor": 13
-            },
-            {
-              "apartmentName": "호계럭키",
-              "buildYear": 1992,
-              "dongName": "호계동",
-              "jibun": "570",
-              "contractDate": "2026-08-12",
-              "priceManwon": 89500,
-              "areaSqm": 127.57,
-              "floor": 1
             }
           ]
         }
