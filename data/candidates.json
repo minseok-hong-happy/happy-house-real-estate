@@ -7,7 +7,7 @@
   },
   "sync": {
     "schedule": "매일 14:00 KST",
-    "lastSuccessfulAt": "2026-12-18 19:59 KST",
+    "lastSuccessfulAt": "2026-12-19 19:31 KST",
     "message": ""
   },
   "discovery": {
@@ -56,22 +56,32 @@
         "dongName": "매교동",
         "jibun": "300",
         "contractDate": "2026-12-09",
-        "priceManwon": 118900,
-        "areaSqm": 84.97,
-        "floor": 11
+        "priceManwon": 86000,
+        "areaSqm": 59.88,
+        "floor": 2
       },
       "areaPrices": [
         {
           "areaTypeSqm": 74,
           "areaLabel": "전용 74㎡ · 약 22평",
           "representativeAreaSqm": 74.81,
-          "count": 71,
-          "averagePriceManwon": 91634,
+          "count": 72,
+          "averagePriceManwon": 91750,
           "minPriceManwon": 79000,
           "maxPriceManwon": 110500,
-          "latestPriceManwon": 106000,
-          "latestContractDate": "2026-11-26",
+          "latestPriceManwon": 100000,
+          "latestContractDate": "2026-12-03",
           "recentTransactions": [
+            {
+              "apartmentName": "매교역푸르지오SKVIEW",
+              "buildYear": 2023,
+              "dongName": "매교동",
+              "jibun": "300",
+              "contractDate": "2026-12-03",
+              "priceManwon": 100000,
+              "areaSqm": 74.94,
+              "floor": 13
+            },
             {
               "apartmentName": "매교역푸르지오SKVIEW",
               "buildYear": 2023,
@@ -91,31 +101,21 @@
               "priceManwon": 110500,
               "areaSqm": 74.69,
               "floor": 7
-            },
-            {
-              "apartmentName": "매교역푸르지오SKVIEW",
-              "buildYear": 2023,
-              "dongName": "매교동",
-              "jibun": "300",
-              "contractDate": "2026-11-14",
-              "priceManwon": 98900,
-              "areaSqm": 74.94,
-              "floor": 2
             }
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 37,
+            "score": 41,
             "observedMonths": 32,
             "periodStart": "2024-03-26",
-            "periodEnd": "2026-11-26",
-            "transactionCount": 141,
+            "periodEnd": "2026-12-03",
+            "transactionCount": 142,
             "baselineSampleCount": 17,
-            "recentSampleCount": 33,
+            "recentSampleCount": 32,
             "baselineMedianPriceManwon": 82500,
-            "recentMedianPriceManwon": 96000,
-            "longTermChangePercent": 16.4,
-            "recentMomentumPercent": 10.7,
+            "recentMedianPriceManwon": 97500,
+            "longTermChangePercent": 18.2,
+            "recentMomentumPercent": 12.1,
             "confidence": "high"
           }
         },
@@ -163,7 +163,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 36,
+            "score": 35,
             "observedMonths": 34,
             "periodStart": "2024-02-04",
             "periodEnd": "2026-12-09",
@@ -323,7 +323,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 51,
+            "score": 50,
             "observedMonths": 34,
             "periodStart": "2024-01-23",
             "periodEnd": "2026-11-10",
@@ -482,7 +482,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 24,
+            "score": 23,
             "observedMonths": 32,
             "periodStart": "2024-03-09",
             "periodEnd": "2026-10-30",
@@ -793,7 +793,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 32,
+            "score": 31,
             "observedMonths": 31,
             "periodStart": "2024-01-05",
             "periodEnd": "2026-07-31",
@@ -879,7 +879,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 58,
+            "score": 57,
             "observedMonths": 32,
             "periodStart": "2024-02-03",
             "periodEnd": "2026-10-15",
@@ -937,7 +937,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 41,
+            "score": 40,
             "observedMonths": 32,
             "periodStart": "2024-04-10",
             "periodEnd": "2026-12-01",
@@ -1371,7 +1371,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 48,
+            "score": 47,
             "observedMonths": 34,
             "periodStart": "2024-01-12",
             "periodEnd": "2026-11-14",
@@ -1573,7 +1573,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 25,
+            "score": 24,
             "observedMonths": 27,
             "periodStart": "2024-08-19",
             "periodEnd": "2026-12-02",
@@ -1766,7 +1766,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 21,
+            "score": 20,
             "observedMonths": 28,
             "periodStart": "2024-06-19",
             "periodEnd": "2026-10-09",
@@ -1831,23 +1831,33 @@
         "buildYear": 2014,
         "dongName": "원천동",
         "jibun": "606",
-        "contractDate": "2026-11-26",
-        "priceManwon": 150000,
-        "areaSqm": 84.9424,
-        "floor": 11
+        "contractDate": "2026-12-02",
+        "priceManwon": 125000,
+        "areaSqm": 59.9306,
+        "floor": 31
       },
       "areaPrices": [
         {
           "areaTypeSqm": 59,
           "areaLabel": "전용 59㎡ · 약 18평",
           "representativeAreaSqm": 59.95,
-          "count": 65,
-          "averagePriceManwon": 113089,
+          "count": 66,
+          "averagePriceManwon": 113270,
           "minPriceManwon": 85000,
           "maxPriceManwon": 137500,
-          "latestPriceManwon": 130200,
-          "latestContractDate": "2026-11-17",
+          "latestPriceManwon": 125000,
+          "latestContractDate": "2026-12-02",
           "recentTransactions": [
+            {
+              "apartmentName": "광교호반베르디움",
+              "buildYear": 2014,
+              "dongName": "원천동",
+              "jibun": "606",
+              "contractDate": "2026-12-02",
+              "priceManwon": 125000,
+              "areaSqm": 59.9306,
+              "floor": 31
+            },
             {
               "apartmentName": "광교호반베르디움",
               "buildYear": 2014,
@@ -1867,31 +1877,21 @@
               "priceManwon": 127000,
               "areaSqm": 59.9306,
               "floor": 15
-            },
-            {
-              "apartmentName": "광교호반베르디움",
-              "buildYear": 2014,
-              "dongName": "원천동",
-              "jibun": "606",
-              "contractDate": "2026-11-05",
-              "priceManwon": 123000,
-              "areaSqm": 59.9718,
-              "floor": 26
             }
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 78,
-            "observedMonths": 34,
+            "score": 77,
+            "observedMonths": 35,
             "periodStart": "2024-01-06",
-            "periodEnd": "2026-11-17",
-            "transactionCount": 253,
+            "periodEnd": "2026-12-02",
+            "transactionCount": 254,
             "baselineSampleCount": 46,
-            "recentSampleCount": 37,
+            "recentSampleCount": 34,
             "baselineMedianPriceManwon": 77500,
-            "recentMedianPriceManwon": 117500,
-            "longTermChangePercent": 51.6,
-            "recentMomentumPercent": 11.9,
+            "recentMedianPriceManwon": 118250,
+            "longTermChangePercent": 52.6,
+            "recentMomentumPercent": 11,
             "confidence": "high"
           }
         },
@@ -2278,7 +2278,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 60,
+            "score": 59,
             "observedMonths": 33,
             "periodStart": "2024-02-07",
             "periodEnd": "2026-11-14",
@@ -2381,8 +2381,8 @@
           "areaTypeSqm": 59,
           "areaLabel": "전용 59㎡ · 약 18평",
           "representativeAreaSqm": 58.65,
-          "count": 140,
-          "averagePriceManwon": 104844,
+          "count": 141,
+          "averagePriceManwon": 104951,
           "minPriceManwon": 54000,
           "maxPriceManwon": 129000,
           "latestPriceManwon": 109000,
@@ -2425,13 +2425,13 @@
             "observedMonths": 34,
             "periodStart": "2024-01-25",
             "periodEnd": "2026-12-03",
-            "transactionCount": 243,
+            "transactionCount": 244,
             "baselineSampleCount": 25,
-            "recentSampleCount": 82,
+            "recentSampleCount": 83,
             "baselineMedianPriceManwon": 69800,
-            "recentMedianPriceManwon": 109150,
-            "longTermChangePercent": 56.4,
-            "recentMomentumPercent": 10.3,
+            "recentMedianPriceManwon": 109300,
+            "longTermChangePercent": 56.6,
+            "recentMomentumPercent": 10.4,
             "confidence": "high"
           }
         },
@@ -2564,7 +2564,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 53,
+            "score": 52,
             "observedMonths": 33,
             "periodStart": "2024-02-01",
             "periodEnd": "2026-11-09",
@@ -2764,7 +2764,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 56,
+            "score": 55,
             "observedMonths": 33,
             "periodStart": "2024-02-05",
             "periodEnd": "2026-11-03",
@@ -2897,7 +2897,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 17,
+            "score": 16,
             "observedMonths": 29,
             "periodStart": "2024-03-22",
             "periodEnd": "2026-08-22",
@@ -3021,7 +3021,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 60,
+            "score": 61,
             "observedMonths": 32,
             "periodStart": "2024-03-25",
             "periodEnd": "2026-12-05",
@@ -3079,7 +3079,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 51,
+            "score": 50,
             "observedMonths": 31,
             "periodStart": "2024-03-15",
             "periodEnd": "2026-10-28",
@@ -3222,7 +3222,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 67,
+            "score": 66,
             "observedMonths": 31,
             "periodStart": "2024-03-23",
             "periodEnd": "2026-10-16",
@@ -3400,10 +3400,10 @@
         "buildYear": 2013,
         "dongName": "단대동",
         "jibun": "6986",
-        "contractDate": "2026-09-22",
-        "priceManwon": 107000,
-        "areaSqm": 84.9919,
-        "floor": 11
+        "contractDate": "2026-11-27",
+        "priceManwon": 120000,
+        "areaSqm": 109.1144,
+        "floor": 2
       },
       "areaPrices": [
         {
@@ -3497,13 +3497,23 @@
           "areaTypeSqm": 110,
           "areaLabel": "전용 110㎡ · 약 33평",
           "representativeAreaSqm": 109.11,
-          "count": 1,
-          "averagePriceManwon": 97500,
+          "count": 2,
+          "averagePriceManwon": 108750,
           "minPriceManwon": 97500,
-          "maxPriceManwon": 97500,
-          "latestPriceManwon": 97500,
-          "latestContractDate": "2026-01-01",
+          "maxPriceManwon": 120000,
+          "latestPriceManwon": 120000,
+          "latestContractDate": "2026-11-27",
           "recentTransactions": [
+            {
+              "apartmentName": "코오롱하늘채",
+              "buildYear": 2013,
+              "dongName": "단대동",
+              "jibun": "6986",
+              "contractDate": "2026-11-27",
+              "priceManwon": 120000,
+              "areaSqm": 109.1144,
+              "floor": 2
+            },
             {
               "apartmentName": "코오롱하늘채",
               "buildYear": 2013,
@@ -3518,8 +3528,8 @@
           "growthAnalysis": {
             "status": "insufficient",
             "message": "비교 가능한 장기 거래가 부족합니다.",
-            "observedMonths": 23,
-            "transactionCount": 3
+            "observedMonths": 34,
+            "transactionCount": 4
           }
         }
       ]
@@ -3594,7 +3604,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 57,
+            "score": 56,
             "observedMonths": 34,
             "periodStart": "2024-01-20",
             "periodEnd": "2026-11-29",
@@ -3632,23 +3642,33 @@
         "buildYear": 2024,
         "dongName": "인계동",
         "jibun": "1173",
-        "contractDate": "2026-11-28",
-        "priceManwon": 86000,
-        "areaSqm": 59.99,
-        "floor": 10
+        "contractDate": "2026-12-14",
+        "priceManwon": 39000,
+        "areaSqm": 39.77,
+        "floor": 1
       },
       "areaPrices": [
         {
           "areaTypeSqm": 39,
           "areaLabel": "전용 39㎡ · 약 12평",
           "representativeAreaSqm": 39.77,
-          "count": 53,
-          "averagePriceManwon": 38611,
+          "count": 54,
+          "averagePriceManwon": 38619,
           "minPriceManwon": 33000,
           "maxPriceManwon": 42800,
-          "latestPriceManwon": 41700,
-          "latestContractDate": "2026-11-27",
+          "latestPriceManwon": 39000,
+          "latestContractDate": "2026-12-14",
           "recentTransactions": [
+            {
+              "apartmentName": "수원센트럴아이파크자이",
+              "buildYear": 2024,
+              "dongName": "인계동",
+              "jibun": "1173",
+              "contractDate": "2026-12-14",
+              "priceManwon": 39000,
+              "areaSqm": 39.77,
+              "floor": 1
+            },
             {
               "apartmentName": "수원센트럴아이파크자이",
               "buildYear": 2024,
@@ -3668,16 +3688,6 @@
               "priceManwon": 39000,
               "areaSqm": 39.77,
               "floor": 14
-            },
-            {
-              "apartmentName": "수원센트럴아이파크자이",
-              "buildYear": 2024,
-              "dongName": "인계동",
-              "jibun": "1173",
-              "contractDate": "2026-11-18",
-              "priceManwon": 40000,
-              "areaSqm": 39.77,
-              "floor": 2
             }
           ],
           "growthAnalysis": {
@@ -3685,14 +3695,14 @@
             "score": 27,
             "observedMonths": 23,
             "periodStart": "2025-01-08",
-            "periodEnd": "2026-11-27",
-            "transactionCount": 72,
+            "periodEnd": "2026-12-14",
+            "transactionCount": 73,
             "baselineSampleCount": 3,
-            "recentSampleCount": 36,
+            "recentSampleCount": 33,
             "baselineMedianPriceManwon": 34000,
-            "recentMedianPriceManwon": 39750,
-            "longTermChangePercent": 16.9,
-            "recentMomentumPercent": 7.1,
+            "recentMedianPriceManwon": 40000,
+            "longTermChangePercent": 17.6,
+            "recentMomentumPercent": 7.2,
             "confidence": "limited"
           }
         },
@@ -3856,7 +3866,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 18,
+            "score": 17,
             "observedMonths": 20,
             "periodStart": "2025-03-10",
             "periodEnd": "2026-11-14",
@@ -3934,23 +3944,33 @@
         "buildYear": 2023,
         "dongName": "매교동",
         "jibun": "292",
-        "contractDate": "2026-12-07",
-        "priceManwon": 77650,
-        "areaSqm": 49.92,
-        "floor": 15
+        "contractDate": "2026-12-12",
+        "priceManwon": 50500,
+        "areaSqm": 39.74,
+        "floor": 3
       },
       "areaPrices": [
         {
           "areaTypeSqm": 39,
           "areaLabel": "전용 39㎡ · 약 12평",
           "representativeAreaSqm": 39.74,
-          "count": 8,
-          "averagePriceManwon": 44081,
+          "count": 9,
+          "averagePriceManwon": 44794,
           "minPriceManwon": 39200,
-          "maxPriceManwon": 49800,
-          "latestPriceManwon": 49800,
-          "latestContractDate": "2026-10-29",
+          "maxPriceManwon": 50500,
+          "latestPriceManwon": 50500,
+          "latestContractDate": "2026-12-12",
           "recentTransactions": [
+            {
+              "apartmentName": "힐스테이트푸르지오수원",
+              "buildYear": 2023,
+              "dongName": "매교동",
+              "jibun": "292",
+              "contractDate": "2026-12-12",
+              "priceManwon": 50500,
+              "areaSqm": 39.74,
+              "floor": 3
+            },
             {
               "apartmentName": "힐스테이트푸르지오수원",
               "buildYear": 2023,
@@ -3970,23 +3990,13 @@
               "priceManwon": 47250,
               "areaSqm": 39.74,
               "floor": 12
-            },
-            {
-              "apartmentName": "힐스테이트푸르지오수원",
-              "buildYear": 2023,
-              "dongName": "매교동",
-              "jibun": "292",
-              "contractDate": "2026-07-08",
-              "priceManwon": 39200,
-              "areaSqm": 39.74,
-              "floor": 2
             }
           ],
           "growthAnalysis": {
             "status": "insufficient",
             "message": "비교 가능한 장기 거래가 부족합니다.",
-            "observedMonths": 31,
-            "transactionCount": 20
+            "observedMonths": 32,
+            "transactionCount": 21
           }
         },
         {
@@ -4033,7 +4043,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 31,
+            "score": 29,
             "observedMonths": 28,
             "periodStart": "2024-06-28",
             "periodEnd": "2026-11-06",
@@ -4149,7 +4159,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 52,
+            "score": 51,
             "observedMonths": 35,
             "periodStart": "2024-01-08",
             "periodEnd": "2026-12-02",
@@ -4343,9 +4353,9 @@
         "buildYear": 2021,
         "dongName": "고등동",
         "jibun": "310",
-        "contractDate": "2026-11-27",
-        "priceManwon": 63000,
-        "areaSqm": 51.99,
+        "contractDate": "2026-12-12",
+        "priceManwon": 86500,
+        "areaSqm": 74.98,
         "floor": 4
       },
       "areaPrices": [
@@ -4440,57 +4450,57 @@
           "areaTypeSqm": 74,
           "areaLabel": "전용 74㎡ · 약 22평",
           "representativeAreaSqm": 74.98,
-          "count": 101,
-          "averagePriceManwon": 80424,
+          "count": 104,
+          "averagePriceManwon": 80657,
           "minPriceManwon": 69000,
           "maxPriceManwon": 96000,
-          "latestPriceManwon": 88000,
-          "latestContractDate": "2026-11-19",
+          "latestPriceManwon": 86500,
+          "latestContractDate": "2026-12-12",
           "recentTransactions": [
             {
               "apartmentName": "수원역푸르지오자이",
               "buildYear": 2021,
               "dongName": "고등동",
               "jibun": "310",
-              "contractDate": "2026-11-19",
-              "priceManwon": 88000,
+              "contractDate": "2026-12-12",
+              "priceManwon": 86500,
               "areaSqm": 74.98,
-              "floor": 14
+              "floor": 4
             },
             {
               "apartmentName": "수원역푸르지오자이",
               "buildYear": 2021,
               "dongName": "고등동",
               "jibun": "310",
-              "contractDate": "2026-11-15",
-              "priceManwon": 95000,
-              "areaSqm": 74.99,
-              "floor": 19
-            },
-            {
-              "apartmentName": "수원역푸르지오자이",
-              "buildYear": 2021,
-              "dongName": "고등동",
-              "jibun": "310",
-              "contractDate": "2026-11-15",
-              "priceManwon": 84800,
+              "contractDate": "2026-12-12",
+              "priceManwon": 89000,
               "areaSqm": 74.98,
               "floor": 5
+            },
+            {
+              "apartmentName": "수원역푸르지오자이",
+              "buildYear": 2021,
+              "dongName": "고등동",
+              "jibun": "310",
+              "contractDate": "2026-12-02",
+              "priceManwon": 90000,
+              "areaSqm": 74.99,
+              "floor": 4
             }
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 34,
+            "score": 35,
             "observedMonths": 35,
             "periodStart": "2024-01-03",
-            "periodEnd": "2026-11-19",
-            "transactionCount": 264,
+            "periodEnd": "2026-12-12",
+            "transactionCount": 267,
             "baselineSampleCount": 42,
-            "recentSampleCount": 50,
+            "recentSampleCount": 48,
             "baselineMedianPriceManwon": 74000,
-            "recentMedianPriceManwon": 84000,
-            "longTermChangePercent": 13.5,
-            "recentMomentumPercent": 9.1,
+            "recentMedianPriceManwon": 85000,
+            "longTermChangePercent": 14.9,
+            "recentMomentumPercent": 10,
             "confidence": "high"
           }
         },
@@ -4498,13 +4508,23 @@
           "areaTypeSqm": 84,
           "areaLabel": "전용 84㎡ · 약 25평",
           "representativeAreaSqm": 84.99,
-          "count": 59,
-          "averagePriceManwon": 90281,
+          "count": 60,
+          "averagePriceManwon": 90360,
           "minPriceManwon": 57000,
           "maxPriceManwon": 110000,
-          "latestPriceManwon": 102000,
-          "latestContractDate": "2026-11-23",
+          "latestPriceManwon": 95000,
+          "latestContractDate": "2026-12-08",
           "recentTransactions": [
+            {
+              "apartmentName": "수원역푸르지오자이",
+              "buildYear": 2021,
+              "dongName": "고등동",
+              "jibun": "310",
+              "contractDate": "2026-12-08",
+              "priceManwon": 95000,
+              "areaSqm": 84.99,
+              "floor": 2
+            },
             {
               "apartmentName": "수원역푸르지오자이",
               "buildYear": 2021,
@@ -4524,36 +4544,26 @@
               "priceManwon": 110000,
               "areaSqm": 84.98,
               "floor": 14
-            },
-            {
-              "apartmentName": "수원역푸르지오자이",
-              "buildYear": 2021,
-              "dongName": "고등동",
-              "jibun": "310",
-              "contractDate": "2026-11-09",
-              "priceManwon": 102000,
-              "areaSqm": 84.99,
-              "floor": 12
             }
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 33,
+            "score": 34,
             "observedMonths": 35,
             "periodStart": "2024-01-02",
-            "periodEnd": "2026-11-23",
-            "transactionCount": 147,
+            "periodEnd": "2026-12-08",
+            "transactionCount": 148,
             "baselineSampleCount": 21,
-            "recentSampleCount": 33,
+            "recentSampleCount": 32,
             "baselineMedianPriceManwon": 84800,
-            "recentMedianPriceManwon": 95000,
-            "longTermChangePercent": 12,
-            "recentMomentumPercent": 10.5,
+            "recentMedianPriceManwon": 95500,
+            "longTermChangePercent": 12.6,
+            "recentMomentumPercent": 11,
             "confidence": "high"
           }
         }
       ],
-      "discoveryCount": 160
+      "discoveryCount": 164
     },
     {
       "id": "auto-41115-%ED%99%94%EC%84%9C%EB%8F%99%7C650%7C%ED%99%94%EC%84%9C%EC%A3%BC%EA%B3%B54%EB%8B%A8%EC%A7%80",
@@ -4627,7 +4637,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 83,
+            "score": 84,
             "observedMonths": 35,
             "periodStart": "2024-01-06",
             "periodEnd": "2026-12-02",
@@ -4931,23 +4941,33 @@
         "buildYear": 1985,
         "dongName": "우만동",
         "jibun": "129-1",
-        "contractDate": "2026-09-15",
-        "priceManwon": 103000,
-        "areaSqm": 126.45,
-        "floor": 3
+        "contractDate": "2026-12-10",
+        "priceManwon": 90000,
+        "areaSqm": 84.91,
+        "floor": 4
       },
       "areaPrices": [
         {
           "areaTypeSqm": 74,
           "areaLabel": "전용 74㎡ · 약 22평",
           "representativeAreaSqm": 73.53,
-          "count": 3,
-          "averagePriceManwon": 69500,
+          "count": 4,
+          "averagePriceManwon": 72250,
           "minPriceManwon": 68500,
-          "maxPriceManwon": 71000,
-          "latestPriceManwon": 71000,
-          "latestContractDate": "2026-06-15",
+          "maxPriceManwon": 80500,
+          "latestPriceManwon": 80500,
+          "latestContractDate": "2026-12-05",
           "recentTransactions": [
+            {
+              "apartmentName": "현대",
+              "buildYear": 1985,
+              "dongName": "우만동",
+              "jibun": "129-1",
+              "contractDate": "2026-12-05",
+              "priceManwon": 80500,
+              "areaSqm": 73.53,
+              "floor": 2
+            },
             {
               "apartmentName": "현대",
               "buildYear": 1985,
@@ -4967,36 +4987,36 @@
               "priceManwon": 68500,
               "areaSqm": 73.53,
               "floor": 4
-            },
-            {
-              "apartmentName": "현대",
-              "buildYear": 1985,
-              "dongName": "우만동",
-              "jibun": "129-1",
-              "contractDate": "2026-02-21",
-              "priceManwon": 69000,
-              "areaSqm": 73.53,
-              "floor": 1
             }
           ],
           "growthAnalysis": {
             "status": "insufficient",
             "message": "비교 가능한 장기 거래가 부족합니다.",
-            "observedMonths": 27,
-            "transactionCount": 9
+            "observedMonths": 33,
+            "transactionCount": 10
           }
         },
         {
           "areaTypeSqm": 84,
           "areaLabel": "전용 84㎡ · 약 25평",
           "representativeAreaSqm": 84.91,
-          "count": 3,
-          "averagePriceManwon": 81667,
+          "count": 4,
+          "averagePriceManwon": 83750,
           "minPriceManwon": 78000,
-          "maxPriceManwon": 85000,
-          "latestPriceManwon": 85000,
-          "latestContractDate": "2026-05-30",
+          "maxPriceManwon": 90000,
+          "latestPriceManwon": 90000,
+          "latestContractDate": "2026-12-10",
           "recentTransactions": [
+            {
+              "apartmentName": "현대",
+              "buildYear": 1985,
+              "dongName": "우만동",
+              "jibun": "129-1",
+              "contractDate": "2026-12-10",
+              "priceManwon": 90000,
+              "areaSqm": 84.91,
+              "floor": 4
+            },
             {
               "apartmentName": "현대",
               "buildYear": 1985,
@@ -5016,32 +5036,13 @@
               "priceManwon": 78000,
               "areaSqm": 84.91,
               "floor": 2
-            },
-            {
-              "apartmentName": "현대",
-              "buildYear": 1985,
-              "dongName": "우만동",
-              "jibun": "129-1",
-              "contractDate": "2026-01-12",
-              "priceManwon": 82000,
-              "areaSqm": 84.91,
-              "floor": 4
             }
           ],
           "growthAnalysis": {
-            "status": "ok",
-            "score": 3,
-            "observedMonths": 27,
-            "periodStart": "2024-03-12",
-            "periodEnd": "2026-05-30",
-            "transactionCount": 12,
-            "baselineSampleCount": 6,
-            "recentSampleCount": 4,
-            "baselineMedianPriceManwon": 77000,
-            "recentMedianPriceManwon": 81750,
-            "longTermChangePercent": 6.2,
-            "recentMomentumPercent": -2.7,
-            "confidence": "limited"
+            "status": "insufficient",
+            "message": "비교 가능한 장기 거래가 부족합니다.",
+            "observedMonths": 33,
+            "transactionCount": 13
           }
         },
         {
@@ -5094,7 +5095,7 @@
           }
         }
       ],
-      "discoveryCount": 3
+      "discoveryCount": 4
     },
     {
       "id": "auto-41117-%EB%A7%A4%ED%83%84%EB%8F%99%7C1352%7C%EB%A7%A4%ED%83%84%EC%9C%84%EB%B8%8C%ED%95%98%EB%8A%98%EC%B1%84",
@@ -5226,7 +5227,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 11,
+            "score": 10,
             "observedMonths": 33,
             "periodStart": "2024-01-22",
             "periodEnd": "2026-10-09",
@@ -5244,8 +5245,8 @@
           "areaTypeSqm": 84,
           "areaLabel": "전용 84㎡ · 약 25평",
           "representativeAreaSqm": 84.79,
-          "count": 100,
-          "averagePriceManwon": 77651,
+          "count": 99,
+          "averagePriceManwon": 77607,
           "minPriceManwon": 49000,
           "maxPriceManwon": 95000,
           "latestPriceManwon": 86000,
@@ -5284,13 +5285,13 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 39,
+            "score": 38,
             "observedMonths": 35,
             "periodStart": "2024-01-07",
             "periodEnd": "2026-12-05",
-            "transactionCount": 262,
+            "transactionCount": 261,
             "baselineSampleCount": 52,
-            "recentSampleCount": 44,
+            "recentSampleCount": 43,
             "baselineMedianPriceManwon": 69900,
             "recentMedianPriceManwon": 82000,
             "longTermChangePercent": 17.3,
@@ -5458,7 +5459,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 15,
+            "score": 14,
             "observedMonths": 34,
             "periodStart": "2024-01-30",
             "periodEnd": "2026-12-14",
@@ -5473,7 +5474,7 @@
           }
         }
       ],
-      "discoveryCount": 100
+      "discoveryCount": 99
     },
     {
       "id": "auto-41117-%ED%95%98%EB%8F%99%7C1001%7C%EA%B4%91%EA%B5%90%EB%8D%94%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8",
@@ -6063,10 +6064,10 @@
         "buildYear": 2023,
         "dongName": "원천동",
         "jibun": "628",
-        "contractDate": "2026-12-14",
-        "priceManwon": 114000,
+        "contractDate": "2026-12-15",
+        "priceManwon": 97000,
         "areaSqm": 84.9839,
-        "floor": 18
+        "floor": 16
       },
       "areaPrices": [
         {
@@ -6122,13 +6123,23 @@
           "areaTypeSqm": 84,
           "areaLabel": "전용 84㎡ · 약 25평",
           "representativeAreaSqm": 84.99,
-          "count": 41,
-          "averagePriceManwon": 96552,
+          "count": 42,
+          "averagePriceManwon": 96563,
           "minPriceManwon": 87500,
           "maxPriceManwon": 114000,
-          "latestPriceManwon": 114000,
-          "latestContractDate": "2026-12-14",
+          "latestPriceManwon": 97000,
+          "latestContractDate": "2026-12-15",
           "recentTransactions": [
+            {
+              "apartmentName": "영흥숲푸르지오파크비엔",
+              "buildYear": 2023,
+              "dongName": "원천동",
+              "jibun": "628",
+              "contractDate": "2026-12-15",
+              "priceManwon": 97000,
+              "areaSqm": 84.9839,
+              "floor": 16
+            },
             {
               "apartmentName": "영흥숲푸르지오파크비엔",
               "buildYear": 2023,
@@ -6148,16 +6159,6 @@
               "priceManwon": 92000,
               "areaSqm": 84.9957,
               "floor": 1
-            },
-            {
-              "apartmentName": "영흥숲푸르지오파크비엔",
-              "buildYear": 2023,
-              "dongName": "원천동",
-              "jibun": "628",
-              "contractDate": "2026-11-18",
-              "priceManwon": 109700,
-              "areaSqm": 84.9868,
-              "floor": 16
             }
           ],
           "growthAnalysis": {
@@ -6165,14 +6166,14 @@
             "score": 14,
             "observedMonths": 23,
             "periodStart": "2025-01-13",
-            "periodEnd": "2026-12-14",
-            "transactionCount": 64,
+            "periodEnd": "2026-12-15",
+            "transactionCount": 65,
             "baselineSampleCount": 9,
-            "recentSampleCount": 32,
+            "recentSampleCount": 33,
             "baselineMedianPriceManwon": 95500,
-            "recentMedianPriceManwon": 96400,
-            "longTermChangePercent": 0.9,
-            "recentMomentumPercent": 4.4,
+            "recentMedianPriceManwon": 96800,
+            "longTermChangePercent": 1.4,
+            "recentMomentumPercent": 4.9,
             "confidence": "limited"
           }
         },
@@ -6269,7 +6270,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 5,
+            "score": 4,
             "observedMonths": 21,
             "periodStart": "2025-02-15",
             "periodEnd": "2026-11-18",
@@ -6284,7 +6285,7 @@
           }
         }
       ],
-      "discoveryCount": 48
+      "discoveryCount": 49
     },
     {
       "id": "auto-41117-%EC%98%81%ED%86%B5%EB%8F%99%7C957-6%7C%EC%98%81%ED%86%B5%EC%97%90%EB%93%80%ED%8C%8C%ED%81%AC(331%EB%8F%99~337%EB%8F%99)",
@@ -6732,7 +6733,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 41,
+            "score": 40,
             "observedMonths": 33,
             "periodStart": "2024-03-15",
             "periodEnd": "2026-12-05",
@@ -7086,7 +7087,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 37,
+            "score": 36,
             "observedMonths": 34,
             "periodStart": "2024-01-11",
             "periodEnd": "2026-10-31",
@@ -7144,7 +7145,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 6,
+            "score": 5,
             "observedMonths": 27,
             "periodStart": "2024-03-19",
             "periodEnd": "2026-06-09",
@@ -7388,23 +7389,33 @@
         "buildYear": 2004,
         "dongName": "죽전동",
         "jibun": "1165",
-        "contractDate": "2026-12-05",
-        "priceManwon": 90000,
+        "contractDate": "2026-12-16",
+        "priceManwon": 92700,
         "areaSqm": 84.9959,
-        "floor": 8
+        "floor": 6
       },
       "areaPrices": [
         {
           "areaTypeSqm": 84,
           "areaLabel": "전용 84㎡ · 약 25평",
           "representativeAreaSqm": 85,
-          "count": 105,
-          "averagePriceManwon": 81994,
+          "count": 106,
+          "averagePriceManwon": 82095,
           "minPriceManwon": 59500,
           "maxPriceManwon": 95000,
-          "latestPriceManwon": 90000,
-          "latestContractDate": "2026-12-05",
+          "latestPriceManwon": 92700,
+          "latestContractDate": "2026-12-16",
           "recentTransactions": [
+            {
+              "apartmentName": "새터마을죽전힐스테이트",
+              "buildYear": 2004,
+              "dongName": "죽전동",
+              "jibun": "1165",
+              "contractDate": "2026-12-16",
+              "priceManwon": 92700,
+              "areaSqm": 84.9959,
+              "floor": 6
+            },
             {
               "apartmentName": "새터마을죽전힐스테이트",
               "buildYear": 2004,
@@ -7424,16 +7435,6 @@
               "priceManwon": 90000,
               "areaSqm": 84.9959,
               "floor": 1
-            },
-            {
-              "apartmentName": "새터마을죽전힐스테이트",
-              "buildYear": 2004,
-              "dongName": "죽전동",
-              "jibun": "1165",
-              "contractDate": "2026-11-24",
-              "priceManwon": 90500,
-              "areaSqm": 84.9959,
-              "floor": 19
             }
           ],
           "growthAnalysis": {
@@ -7441,19 +7442,19 @@
             "score": 75,
             "observedMonths": 35,
             "periodStart": "2024-01-12",
-            "periodEnd": "2026-12-05",
-            "transactionCount": 326,
+            "periodEnd": "2026-12-16",
+            "transactionCount": 327,
             "baselineSampleCount": 66,
-            "recentSampleCount": 42,
+            "recentSampleCount": 40,
             "baselineMedianPriceManwon": 63000,
-            "recentMedianPriceManwon": 89150,
-            "longTermChangePercent": 41.5,
+            "recentMedianPriceManwon": 89500,
+            "longTermChangePercent": 42.1,
             "recentMomentumPercent": 14.4,
             "confidence": "high"
           }
         }
       ],
-      "discoveryCount": 105
+      "discoveryCount": 106
     },
     {
       "id": "auto-41465-%ED%92%8D%EB%8D%95%EC%B2%9C%EB%8F%99%7C692%7C%EB%B3%B4%EC%9B%90",
@@ -8137,7 +8138,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 32,
+            "score": 31,
             "observedMonths": 32,
             "periodStart": "2024-04-10",
             "periodEnd": "2026-12-15",
@@ -8195,7 +8196,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 22,
+            "score": 21,
             "observedMonths": 28,
             "periodStart": "2024-05-29",
             "periodEnd": "2026-10-09",
@@ -8253,7 +8254,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 13,
+            "score": 12,
             "observedMonths": 31,
             "periodStart": "2024-03-27",
             "periodEnd": "2026-11-08",
@@ -8821,7 +8822,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 13,
+            "score": 12,
             "observedMonths": 21,
             "periodStart": "2024-06-07",
             "periodEnd": "2026-03-06",
@@ -8910,7 +8911,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 63,
+            "score": 62,
             "observedMonths": 30,
             "periodStart": "2024-05-25",
             "periodEnd": "2026-11-13",
@@ -9634,7 +9635,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 56,
+            "score": 55,
             "observedMonths": 35,
             "periodStart": "2024-01-15",
             "periodEnd": "2026-12-01",
@@ -9958,7 +9959,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 50,
+            "score": 49,
             "observedMonths": 31,
             "periodStart": "2024-04-20",
             "periodEnd": "2026-11-21",
@@ -10047,7 +10048,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 48,
+            "score": 47,
             "observedMonths": 30,
             "periodStart": "2024-04-20",
             "periodEnd": "2026-10-28",
@@ -10549,7 +10550,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 15,
+            "score": 14,
             "observedMonths": 27,
             "periodStart": "2024-04-26",
             "periodEnd": "2026-07-29",
@@ -10723,7 +10724,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 24,
+            "score": 23,
             "observedMonths": 25,
             "periodStart": "2024-07-29",
             "periodEnd": "2026-09-12",
@@ -10830,7 +10831,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 31,
+            "score": 30,
             "observedMonths": 29,
             "periodStart": "2024-03-11",
             "periodEnd": "2026-08-01",
@@ -11124,7 +11125,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 57,
+            "score": 56,
             "observedMonths": 30,
             "periodStart": "2024-05-19",
             "periodEnd": "2026-11-21",
@@ -11515,23 +11516,33 @@
         "buildYear": 2014,
         "dongName": "중앙동",
         "jibun": "577",
-        "contractDate": "2026-11-21",
-        "priceManwon": 117000,
-        "areaSqm": 84.98,
-        "floor": 2
+        "contractDate": "2026-11-28",
+        "priceManwon": 107800,
+        "areaSqm": 59.98,
+        "floor": 4
       },
       "areaPrices": [
         {
           "areaTypeSqm": 59,
           "areaLabel": "전용 59㎡ · 약 18평",
           "representativeAreaSqm": 59.98,
-          "count": 12,
-          "averagePriceManwon": 100433,
+          "count": 13,
+          "averagePriceManwon": 101000,
           "minPriceManwon": 91000,
           "maxPriceManwon": 109700,
-          "latestPriceManwon": 109700,
-          "latestContractDate": "2026-10-09",
+          "latestPriceManwon": 107800,
+          "latestContractDate": "2026-11-28",
           "recentTransactions": [
+            {
+              "apartmentName": "중앙동힐스테이트2차",
+              "buildYear": 2014,
+              "dongName": "중앙동",
+              "jibun": "577",
+              "contractDate": "2026-11-28",
+              "priceManwon": 107800,
+              "areaSqm": 59.98,
+              "floor": 4
+            },
             {
               "apartmentName": "중앙동힐스테이트2차",
               "buildYear": 2014,
@@ -11551,31 +11562,21 @@
               "priceManwon": 107000,
               "areaSqm": 59.98,
               "floor": 11
-            },
-            {
-              "apartmentName": "중앙동힐스테이트2차",
-              "buildYear": 2014,
-              "dongName": "중앙동",
-              "jibun": "577",
-              "contractDate": "2026-07-31",
-              "priceManwon": 106000,
-              "areaSqm": 59.98,
-              "floor": 9
             }
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 64,
-            "observedMonths": 31,
+            "score": 66,
+            "observedMonths": 32,
             "periodStart": "2024-03-18",
-            "periodEnd": "2026-10-09",
-            "transactionCount": 45,
+            "periodEnd": "2026-11-28",
+            "transactionCount": 46,
             "baselineSampleCount": 18,
             "recentSampleCount": 6,
             "baselineMedianPriceManwon": 71000,
-            "recentMedianPriceManwon": 105500,
-            "longTermChangePercent": 48.6,
-            "recentMomentumPercent": 11.6,
+            "recentMedianPriceManwon": 106500,
+            "longTermChangePercent": 50,
+            "recentMomentumPercent": 12.1,
             "confidence": "medium"
           }
         },
@@ -11681,7 +11682,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 32,
+            "score": 31,
             "observedMonths": 30,
             "periodStart": "2024-01-02",
             "periodEnd": "2026-07-18",
@@ -11696,7 +11697,7 @@
           }
         }
       ],
-      "discoveryCount": 32
+      "discoveryCount": 33
     },
     {
       "id": "auto-41133-%EB%8F%84%EC%B4%8C%EB%8F%99%7C700%7CLH%EB%8F%99%EB%B6%84%EB%8B%B9%EC%84%BC%ED%8A%B8%EB%9F%B4%ED%8C%8C%ED%81%AC",
@@ -11908,7 +11909,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 49,
+            "score": 48,
             "observedMonths": 30,
             "periodStart": "2024-01-18",
             "periodEnd": "2026-07-30",
@@ -13055,7 +13056,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 55,
+            "score": 54,
             "observedMonths": 34,
             "periodStart": "2024-01-06",
             "periodEnd": "2026-11-13",
@@ -13429,7 +13430,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 21,
+            "score": 20,
             "observedMonths": 29,
             "periodStart": "2024-04-16",
             "periodEnd": "2026-09-03",
@@ -13517,10 +13518,10 @@
         "buildYear": 1993,
         "dongName": "신흥동",
         "jibun": "2024",
-        "contractDate": "2026-09-16",
-        "priceManwon": 99000,
+        "contractDate": "2026-12-02",
+        "priceManwon": 98000,
         "areaSqm": 84.47,
-        "floor": 14
+        "floor": 10
       },
       "areaPrices": [
         {
@@ -13585,13 +13586,23 @@
           "areaTypeSqm": 84,
           "areaLabel": "전용 84㎡ · 약 25평",
           "representativeAreaSqm": 84.47,
-          "count": 18,
-          "averagePriceManwon": 81933,
+          "count": 19,
+          "averagePriceManwon": 82779,
           "minPriceManwon": 60000,
           "maxPriceManwon": 99000,
-          "latestPriceManwon": 99000,
-          "latestContractDate": "2026-09-16",
+          "latestPriceManwon": 98000,
+          "latestContractDate": "2026-12-02",
           "recentTransactions": [
+            {
+              "apartmentName": "두산",
+              "buildYear": 1993,
+              "dongName": "신흥동",
+              "jibun": "2024",
+              "contractDate": "2026-12-02",
+              "priceManwon": 98000,
+              "areaSqm": 84.47,
+              "floor": 10
+            },
             {
               "apartmentName": "두산",
               "buildYear": 1993,
@@ -13611,36 +13622,26 @@
               "priceManwon": 88000,
               "areaSqm": 84.47,
               "floor": 1
-            },
-            {
-              "apartmentName": "두산",
-              "buildYear": 1993,
-              "dongName": "신흥동",
-              "jibun": "2024",
-              "contractDate": "2026-07-21",
-              "priceManwon": 95000,
-              "areaSqm": 84.47,
-              "floor": 10
             }
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 49,
-            "observedMonths": 32,
+            "score": 66,
+            "observedMonths": 35,
             "periodStart": "2024-01-13",
-            "periodEnd": "2026-09-16",
-            "transactionCount": 49,
+            "periodEnd": "2026-12-02",
+            "transactionCount": 50,
             "baselineSampleCount": 8,
-            "recentSampleCount": 9,
+            "recentSampleCount": 5,
             "baselineMedianPriceManwon": 68500,
-            "recentMedianPriceManwon": 88000,
-            "longTermChangePercent": 28.5,
-            "recentMomentumPercent": 17.3,
-            "confidence": "high"
+            "recentMedianPriceManwon": 95000,
+            "longTermChangePercent": 38.7,
+            "recentMomentumPercent": 23.4,
+            "confidence": "medium"
           }
         }
       ],
-      "discoveryCount": 18
+      "discoveryCount": 19
     },
     {
       "id": "auto-41131-%EA%B3%A0%EB%93%B1%EB%8F%99%7C576%7C%ED%8C%90%EA%B5%90%EB%B0%B8%EB%A6%AC%ED%8F%AC%EB%A0%88%EC%9E%90%EC%9D%B4",
@@ -13674,8 +13675,8 @@
           "areaTypeSqm": 59,
           "areaLabel": "전용 59㎡ · 약 18평",
           "representativeAreaSqm": 59.75,
-          "count": 14,
-          "averagePriceManwon": 115264,
+          "count": 15,
+          "averagePriceManwon": 115313,
           "minPriceManwon": 108000,
           "maxPriceManwon": 120000,
           "latestPriceManwon": 118000,
@@ -13696,19 +13697,19 @@
               "buildYear": 2021,
               "dongName": "고등동",
               "jibun": "576",
-              "contractDate": "2026-11-26",
-              "priceManwon": 117500,
-              "areaSqm": 59.92,
-              "floor": 6
+              "contractDate": "2026-11-30",
+              "priceManwon": 116000,
+              "areaSqm": 59.72,
+              "floor": 10
             },
             {
               "apartmentName": "판교밸리포레자이",
               "buildYear": 2021,
               "dongName": "고등동",
               "jibun": "576",
-              "contractDate": "2026-11-21",
-              "priceManwon": 113500,
-              "areaSqm": 59.72,
+              "contractDate": "2026-11-26",
+              "priceManwon": 117500,
+              "areaSqm": 59.92,
               "floor": 6
             }
           ],
@@ -13716,11 +13717,11 @@
             "status": "insufficient",
             "message": "비교 가능한 장기 거래가 부족합니다.",
             "observedMonths": 2,
-            "transactionCount": 14
+            "transactionCount": 15
           }
         }
       ],
-      "discoveryCount": 14
+      "discoveryCount": 15
     },
     {
       "id": "auto-41131-%EC%88%98%EC%A7%84%EB%8F%99%7C2220%7C%EC%97%A0%EB%94%94",
@@ -15013,7 +15014,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 34,
+            "score": 33,
             "observedMonths": 31,
             "periodStart": "2024-04-24",
             "periodEnd": "2026-11-18",
@@ -15523,7 +15524,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 77,
+            "score": 78,
             "observedMonths": 34,
             "periodStart": "2024-01-13",
             "periodEnd": "2026-11-26",
@@ -15612,7 +15613,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 63,
+            "score": 62,
             "observedMonths": 34,
             "periodStart": "2024-01-29",
             "periodEnd": "2026-11-14",
@@ -15906,7 +15907,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 45,
+            "score": 44,
             "observedMonths": 33,
             "periodStart": "2024-02-02",
             "periodEnd": "2026-11-14",
@@ -16240,88 +16241,88 @@
       "discoveryCount": 34
     },
     {
-      "id": "auto-41463-%EC%98%81%EB%8D%95%EB%8F%99%7C976%7C%ED%98%B8%EB%B0%98%EC%8D%A8%EB%B0%8B%EB%A0%88%EC%9D%B4%ED%81%AC%ED%8C%8C%ED%81%AC",
-      "name": "호반써밋레이크파크",
+      "id": "auto-41463-%EC%98%81%EB%8D%95%EB%8F%99%7C969%7C%ED%9D%A5%EB%8D%95%EB%A7%88%EC%9D%847%EB%8B%A8%EC%A7%80%ED%9E%90%EC%8A%A4%ED%85%8C%EC%9D%B4%ED%8A%B8",
+      "name": "흥덕마을7단지힐스테이트",
       "location": "용인시 기흥구 영덕동",
       "lawdCd": "41463",
       "dongNames": [
         "영덕동"
       ],
-      "jibun": "976",
+      "jibun": "969",
       "matchNames": [
-        "호반써밋레이크파크"
+        "흥덕마을7단지힐스테이트"
       ],
       "exactName": true,
       "discovered": true,
-      "completionYear": 2009,
+      "completionYear": 2010,
       "priceStatus": "ok",
       "priceMessage": "",
       "latestTransaction": {
-        "apartmentName": "호반써밋레이크파크",
-        "buildYear": 2009,
+        "apartmentName": "흥덕마을7단지힐스테이트",
+        "buildYear": 2010,
         "dongName": "영덕동",
-        "jibun": "976",
-        "contractDate": "2026-12-05",
-        "priceManwon": 120000,
-        "areaSqm": 84.9983,
-        "floor": 17
+        "jibun": "969",
+        "contractDate": "2026-12-15",
+        "priceManwon": 104000,
+        "areaSqm": 84.981,
+        "floor": 14
       },
       "areaPrices": [
         {
           "areaTypeSqm": 84,
           "areaLabel": "전용 84㎡ · 약 25평",
-          "representativeAreaSqm": 84.97,
+          "representativeAreaSqm": 84.98,
           "count": 32,
-          "averagePriceManwon": 95044,
-          "minPriceManwon": 70000,
-          "maxPriceManwon": 120000,
-          "latestPriceManwon": 120000,
-          "latestContractDate": "2026-12-05",
+          "averagePriceManwon": 91191,
+          "minPriceManwon": 81500,
+          "maxPriceManwon": 107000,
+          "latestPriceManwon": 104000,
+          "latestContractDate": "2026-12-15",
           "recentTransactions": [
             {
-              "apartmentName": "호반써밋레이크파크",
-              "buildYear": 2009,
+              "apartmentName": "흥덕마을7단지힐스테이트",
+              "buildYear": 2010,
               "dongName": "영덕동",
-              "jibun": "976",
-              "contractDate": "2026-12-05",
-              "priceManwon": 120000,
-              "areaSqm": 84.9983,
-              "floor": 17
-            },
-            {
-              "apartmentName": "호반써밋레이크파크",
-              "buildYear": 2009,
-              "dongName": "영덕동",
-              "jibun": "976",
-              "contractDate": "2026-12-04",
-              "priceManwon": 115000,
-              "areaSqm": 84.9983,
+              "jibun": "969",
+              "contractDate": "2026-12-15",
+              "priceManwon": 104000,
+              "areaSqm": 84.981,
               "floor": 14
             },
             {
-              "apartmentName": "호반써밋레이크파크",
-              "buildYear": 2009,
+              "apartmentName": "흥덕마을7단지힐스테이트",
+              "buildYear": 2010,
               "dongName": "영덕동",
-              "jibun": "976",
-              "contractDate": "2026-12-02",
-              "priceManwon": 115500,
-              "areaSqm": 84.9983,
+              "jibun": "969",
+              "contractDate": "2026-10-28",
+              "priceManwon": 100600,
+              "areaSqm": 84.975,
+              "floor": 18
+            },
+            {
+              "apartmentName": "흥덕마을7단지힐스테이트",
+              "buildYear": 2010,
+              "dongName": "영덕동",
+              "jibun": "969",
+              "contractDate": "2026-10-10",
+              "priceManwon": 98000,
+              "areaSqm": 84.981,
               "floor": 16
             }
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 80,
+            "score": 51,
             "observedMonths": 35,
-            "periodStart": "2024-01-08",
-            "periodEnd": "2026-12-05",
-            "transactionCount": 101,
-            "baselineSampleCount": 21,
-            "recentSampleCount": 11,
-            "baselineMedianPriceManwon": 72500,
-            "recentMedianPriceManwon": 107500,
-            "longTermChangePercent": 48.3,
-            "recentMomentumPercent": 19.6,
+            "periodStart": "2024-01-26",
+            "periodEnd": "2026-12-15",
+            "transactionCount": 84,
+            "baselineSampleCount": 12,
+            "recentSampleCount": 13,
+            "baselineMedianPriceManwon": 75000,
+            "recentMedianPriceManwon": 98000,
+            "longTermChangePercent": 30.7,
+            "recentMomentumPercent": 13,
             "confidence": "high"
           }
         }
