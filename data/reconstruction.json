@@ -7,7 +7,7 @@
     "url": "https://www.data.go.kr/data/15160169/fileData.do"
   },
   "sync": {
-    "lastSuccessfulAt": "2026-12-22 21:24 KST",
+    "lastSuccessfulAt": "2026-12-23 21:00 KST",
     "message": ""
   },
   "geocoding": {
@@ -4177,14 +4177,14 @@
       "projectType": "재건축(공동주택)",
       "supplyHouseholds": 2698,
       "latestTransaction": {
-        "apartmentName": "개포주공7단지",
+        "apartmentName": "개포주공6단지",
         "buildYear": 1983,
         "dongName": "개포동",
         "jibun": "185",
-        "contractDate": "2026-11-07",
-        "priceManwon": 288000,
-        "areaSqm": 60.76,
-        "floor": 1
+        "contractDate": "2026-11-27",
+        "priceManwon": 337000,
+        "areaSqm": 73.02,
+        "floor": 11
       },
       "geocodeStatus": "not_configured",
       "geocodeMessage": "NAVER Geocoding 설정 대기",
@@ -4324,14 +4324,24 @@
         {
           "areaTypeSqm": 74,
           "areaLabel": "전용 74㎡ · 약 22평",
-          "representativeAreaSqm": 73.1,
-          "count": 6,
-          "averagePriceManwon": 347833,
+          "representativeAreaSqm": 73.09,
+          "count": 7,
+          "averagePriceManwon": 346286,
           "minPriceManwon": 310000,
           "maxPriceManwon": 377000,
-          "latestPriceManwon": 325000,
-          "latestContractDate": "2026-09-22",
+          "latestPriceManwon": 337000,
+          "latestContractDate": "2026-11-27",
           "recentTransactions": [
+            {
+              "apartmentName": "개포주공6단지",
+              "buildYear": 1983,
+              "dongName": "개포동",
+              "jibun": "185",
+              "contractDate": "2026-11-27",
+              "priceManwon": 337000,
+              "areaSqm": 73.02,
+              "floor": 11
+            },
             {
               "apartmentName": "개포주공6단지",
               "buildYear": 1983,
@@ -4351,16 +4361,6 @@
               "priceManwon": 310000,
               "areaSqm": 73.26,
               "floor": 7
-            },
-            {
-              "apartmentName": "개포주공6단지",
-              "buildYear": 1983,
-              "dongName": "개포동",
-              "jibun": "185",
-              "contractDate": "2026-06-10",
-              "priceManwon": 340000,
-              "areaSqm": 73.02,
-              "floor": 6
             }
           ]
         },
@@ -10667,10 +10667,10 @@
         "buildYear": 1992,
         "dongName": "호계동",
         "jibun": "570",
-        "contractDate": "2026-11-26",
-        "priceManwon": 81000,
+        "contractDate": "2026-12-02",
+        "priceManwon": 97700,
         "areaSqm": 127.57,
-        "floor": 1
+        "floor": 4
       },
       "geocodeStatus": "not_configured",
       "geocodeMessage": "NAVER Geocoding 설정 대기",
@@ -10725,13 +10725,23 @@
           "areaTypeSqm": 128,
           "areaLabel": "전용 128㎡ · 약 39평",
           "representativeAreaSqm": 127.57,
-          "count": 10,
-          "averagePriceManwon": 85780,
+          "count": 11,
+          "averagePriceManwon": 86864,
           "minPriceManwon": 78000,
-          "maxPriceManwon": 94000,
-          "latestPriceManwon": 81000,
-          "latestContractDate": "2026-11-26",
+          "maxPriceManwon": 97700,
+          "latestPriceManwon": 97700,
+          "latestContractDate": "2026-12-02",
           "recentTransactions": [
+            {
+              "apartmentName": "호계럭키",
+              "buildYear": 1992,
+              "dongName": "호계동",
+              "jibun": "570",
+              "contractDate": "2026-12-02",
+              "priceManwon": 97700,
+              "areaSqm": 127.57,
+              "floor": 4
+            },
             {
               "apartmentName": "호계럭키",
               "buildYear": 1992,
@@ -10751,16 +10761,6 @@
               "priceManwon": 85000,
               "areaSqm": 127.57,
               "floor": 7
-            },
-            {
-              "apartmentName": "호계럭키",
-              "buildYear": 1992,
-              "dongName": "호계동",
-              "jibun": "570",
-              "contractDate": "2026-08-21",
-              "priceManwon": 94000,
-              "areaSqm": 127.57,
-              "floor": 13
             }
           ]
         }
