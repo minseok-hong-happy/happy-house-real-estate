@@ -7,7 +7,7 @@
     "url": "https://www.data.go.kr/data/15160169/fileData.do"
   },
   "sync": {
-    "lastSuccessfulAt": "2026-12-23 21:00 KST",
+    "lastSuccessfulAt": "2026-12-25 20:57 KST",
     "message": ""
   },
   "geocoding": {
@@ -2896,9 +2896,9 @@
         "buildYear": 1983,
         "dongName": "잠원동",
         "jibun": "55-12",
-        "contractDate": "2026-05-15",
-        "priceManwon": 260000,
-        "areaSqm": 52.32,
+        "contractDate": "2026-12-04",
+        "priceManwon": 216460,
+        "areaSqm": 52.26,
         "floor": 8
       },
       "geocodeStatus": "not_configured",
@@ -2910,14 +2910,24 @@
         {
           "areaTypeSqm": 52,
           "areaLabel": "전용 52㎡ · 약 16평",
-          "representativeAreaSqm": 52.31,
-          "count": 5,
-          "averagePriceManwon": 231971,
+          "representativeAreaSqm": 52.3,
+          "count": 6,
+          "averagePriceManwon": 229386,
           "minPriceManwon": 187119,
           "maxPriceManwon": 299000,
-          "latestPriceManwon": 260000,
-          "latestContractDate": "2026-05-15",
+          "latestPriceManwon": 216460,
+          "latestContractDate": "2026-12-04",
           "recentTransactions": [
+            {
+              "apartmentName": "신반포16",
+              "buildYear": 1983,
+              "dongName": "잠원동",
+              "jibun": "55-12",
+              "contractDate": "2026-12-04",
+              "priceManwon": 216460,
+              "areaSqm": 52.26,
+              "floor": 8
+            },
             {
               "apartmentName": "신반포16",
               "buildYear": 1983,
@@ -2937,16 +2947,6 @@
               "priceManwon": 207119,
               "areaSqm": 52.32,
               "floor": 7
-            },
-            {
-              "apartmentName": "신반포16",
-              "buildYear": 1983,
-              "dongName": "잠원동",
-              "jibun": "55-12",
-              "contractDate": "2026-02-04",
-              "priceManwon": 206619,
-              "areaSqm": 52.26,
-              "floor": 5
             }
           ]
         },
@@ -4878,14 +4878,14 @@
       "projectType": "재건축(공동주택)",
       "supplyHouseholds": 746,
       "latestTransaction": {
-        "apartmentName": "장안현대홈타운(336)",
-        "buildYear": 2003,
+        "apartmentName": "장안현대",
+        "buildYear": 1984,
         "dongName": "장안동",
-        "jibun": "336",
-        "contractDate": "2026-12-08",
-        "priceManwon": 140000,
-        "areaSqm": 112.78,
-        "floor": 17
+        "jibun": "95-1",
+        "contractDate": "2026-12-16",
+        "priceManwon": 97700,
+        "areaSqm": 95.39,
+        "floor": 8
       },
       "geocodeStatus": "not_configured",
       "geocodeMessage": "NAVER Geocoding 설정 대기",
@@ -4983,13 +4983,23 @@
           "areaTypeSqm": 95,
           "areaLabel": "전용 95㎡ · 약 29평",
           "representativeAreaSqm": 95.42,
-          "count": 20,
-          "averagePriceManwon": 90725,
+          "count": 21,
+          "averagePriceManwon": 91057,
           "minPriceManwon": 70000,
           "maxPriceManwon": 100000,
-          "latestPriceManwon": 70000,
-          "latestContractDate": "2026-12-08",
+          "latestPriceManwon": 97700,
+          "latestContractDate": "2026-12-16",
           "recentTransactions": [
+            {
+              "apartmentName": "장안현대",
+              "buildYear": 1984,
+              "dongName": "장안동",
+              "jibun": "95-1",
+              "contractDate": "2026-12-16",
+              "priceManwon": 97700,
+              "areaSqm": 95.39,
+              "floor": 8
+            },
             {
               "apartmentName": "장안현대",
               "buildYear": 1984,
@@ -5009,16 +5019,6 @@
               "priceManwon": 98000,
               "areaSqm": 95.39,
               "floor": 1
-            },
-            {
-              "apartmentName": "장안현대",
-              "buildYear": 1984,
-              "dongName": "장안동",
-              "jibun": "95-1",
-              "contractDate": "2026-11-26",
-              "priceManwon": 95000,
-              "areaSqm": 95.44,
-              "floor": 4
             }
           ]
         },
@@ -8564,9 +8564,9 @@
         "buildYear": 1978,
         "dongName": "잠원동",
         "jibun": "73",
-        "contractDate": "2026-11-07",
-        "priceManwon": 390000,
-        "areaSqm": 68.91,
+        "contractDate": "2026-11-30",
+        "priceManwon": 495000,
+        "areaSqm": 107.31,
         "floor": 6
       },
       "geocodeStatus": "not_configured",
@@ -8708,13 +8708,23 @@
           "areaTypeSqm": 107,
           "areaLabel": "전용 107㎡ · 약 32평",
           "representativeAreaSqm": 107.31,
-          "count": 7,
-          "averagePriceManwon": 536571,
+          "count": 8,
+          "averagePriceManwon": 531375,
           "minPriceManwon": 462000,
           "maxPriceManwon": 572000,
-          "latestPriceManwon": 480000,
-          "latestContractDate": "2026-09-16",
+          "latestPriceManwon": 495000,
+          "latestContractDate": "2026-11-30",
           "recentTransactions": [
+            {
+              "apartmentName": "신반포2",
+              "buildYear": 1978,
+              "dongName": "잠원동",
+              "jibun": "73",
+              "contractDate": "2026-11-30",
+              "priceManwon": 495000,
+              "areaSqm": 107.31,
+              "floor": 6
+            },
             {
               "apartmentName": "신반포2",
               "buildYear": 1978,
@@ -8734,16 +8744,6 @@
               "priceManwon": 462000,
               "areaSqm": 107.31,
               "floor": 2
-            },
-            {
-              "apartmentName": "신반포2",
-              "buildYear": 1978,
-              "dongName": "잠원동",
-              "jibun": "73",
-              "contractDate": "2026-07-03",
-              "priceManwon": 562000,
-              "areaSqm": 107.31,
-              "floor": 12
             }
           ]
         },
