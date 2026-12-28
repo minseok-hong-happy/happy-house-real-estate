@@ -7,7 +7,7 @@
   },
   "sync": {
     "schedule": "매일 14:00 KST",
-    "lastSuccessfulAt": "2026-12-27 20:37 KST",
+    "lastSuccessfulAt": "2026-12-28 22:54 KST",
     "message": ""
   },
   "discovery": {
@@ -1757,7 +1757,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 18,
+            "score": 17,
             "observedMonths": 28,
             "periodStart": "2024-06-19",
             "periodEnd": "2026-10-09",
@@ -2014,7 +2014,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 37,
+            "score": 36,
             "observedMonths": 22,
             "periodStart": "2025-01-18",
             "periodEnd": "2026-11-28",
@@ -3633,23 +3633,33 @@
         "buildYear": 2024,
         "dongName": "인계동",
         "jibun": "1173",
-        "contractDate": "2026-12-19",
-        "priceManwon": 104500,
-        "areaSqm": 84.99,
-        "floor": 9
+        "contractDate": "2026-12-21",
+        "priceManwon": 39250,
+        "areaSqm": 39.77,
+        "floor": 13
       },
       "areaPrices": [
         {
           "areaTypeSqm": 39,
           "areaLabel": "전용 39㎡ · 약 12평",
           "representativeAreaSqm": 39.77,
-          "count": 55,
-          "averagePriceManwon": 38671,
+          "count": 57,
+          "averagePriceManwon": 38739,
           "minPriceManwon": 33000,
           "maxPriceManwon": 42800,
-          "latestPriceManwon": 41500,
-          "latestContractDate": "2026-12-16",
+          "latestPriceManwon": 39250,
+          "latestContractDate": "2026-12-21",
           "recentTransactions": [
+            {
+              "apartmentName": "수원센트럴아이파크자이",
+              "buildYear": 2024,
+              "dongName": "인계동",
+              "jibun": "1173",
+              "contractDate": "2026-12-21",
+              "priceManwon": 39250,
+              "areaSqm": 39.77,
+              "floor": 13
+            },
             {
               "apartmentName": "수원센트럴아이파크자이",
               "buildYear": 2024,
@@ -3669,31 +3679,21 @@
               "priceManwon": 39000,
               "areaSqm": 39.77,
               "floor": 1
-            },
-            {
-              "apartmentName": "수원센트럴아이파크자이",
-              "buildYear": 2024,
-              "dongName": "인계동",
-              "jibun": "1173",
-              "contractDate": "2026-11-27",
-              "priceManwon": 41700,
-              "areaSqm": 39.77,
-              "floor": 5
             }
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 24,
+            "score": 28,
             "observedMonths": 23,
             "periodStart": "2025-01-08",
-            "periodEnd": "2026-12-16",
-            "transactionCount": 74,
+            "periodEnd": "2026-12-21",
+            "transactionCount": 76,
             "baselineSampleCount": 3,
             "recentSampleCount": 33,
             "baselineMedianPriceManwon": 34000,
-            "recentMedianPriceManwon": 40000,
-            "longTermChangePercent": 17.6,
-            "recentMomentumPercent": 6.7,
+            "recentMedianPriceManwon": 40600,
+            "longTermChangePercent": 19.4,
+            "recentMomentumPercent": 8.3,
             "confidence": "limited"
           }
         },
@@ -4344,10 +4344,10 @@
         "buildYear": 2021,
         "dongName": "고등동",
         "jibun": "310",
-        "contractDate": "2026-12-19",
-        "priceManwon": 103000,
+        "contractDate": "2026-12-22",
+        "priceManwon": 109500,
         "areaSqm": 84.99,
-        "floor": 13
+        "floor": 12
       },
       "areaPrices": [
         {
@@ -4393,13 +4393,23 @@
           "areaTypeSqm": 59,
           "areaLabel": "전용 59㎡ · 약 18평",
           "representativeAreaSqm": 59.99,
-          "count": 35,
-          "averagePriceManwon": 72514,
+          "count": 36,
+          "averagePriceManwon": 72806,
           "minPriceManwon": 63800,
           "maxPriceManwon": 87000,
-          "latestPriceManwon": 77500,
-          "latestContractDate": "2026-12-11",
+          "latestPriceManwon": 83000,
+          "latestContractDate": "2026-12-21",
           "recentTransactions": [
+            {
+              "apartmentName": "수원역푸르지오자이",
+              "buildYear": 2021,
+              "dongName": "고등동",
+              "jibun": "310",
+              "contractDate": "2026-12-21",
+              "priceManwon": 83000,
+              "areaSqm": 59.99,
+              "floor": 8
+            },
             {
               "apartmentName": "수원역푸르지오자이",
               "buildYear": 2021,
@@ -4419,31 +4429,21 @@
               "priceManwon": 81500,
               "areaSqm": 59.99,
               "floor": 13
-            },
-            {
-              "apartmentName": "수원역푸르지오자이",
-              "buildYear": 2021,
-              "dongName": "고등동",
-              "jibun": "310",
-              "contractDate": "2026-11-16",
-              "priceManwon": 87000,
-              "areaSqm": 59.99,
-              "floor": 10
             }
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 41,
-            "observedMonths": 34,
+            "score": 42,
+            "observedMonths": 35,
             "periodStart": "2024-02-03",
-            "periodEnd": "2026-12-11",
-            "transactionCount": 122,
+            "periodEnd": "2026-12-21",
+            "transactionCount": 123,
             "baselineSampleCount": 29,
-            "recentSampleCount": 15,
+            "recentSampleCount": 16,
             "baselineMedianPriceManwon": 65000,
-            "recentMedianPriceManwon": 77500,
-            "longTermChangePercent": 19.2,
-            "recentMomentumPercent": 13.5,
+            "recentMedianPriceManwon": 77750,
+            "longTermChangePercent": 19.6,
+            "recentMomentumPercent": 13.8,
             "confidence": "high"
           }
         },
@@ -4509,13 +4509,23 @@
           "areaTypeSqm": 84,
           "areaLabel": "전용 84㎡ · 약 25평",
           "representativeAreaSqm": 84.99,
-          "count": 62,
-          "averagePriceManwon": 90732,
+          "count": 63,
+          "averagePriceManwon": 91030,
           "minPriceManwon": 57000,
           "maxPriceManwon": 110000,
-          "latestPriceManwon": 103000,
-          "latestContractDate": "2026-12-19",
+          "latestPriceManwon": 109500,
+          "latestContractDate": "2026-12-22",
           "recentTransactions": [
+            {
+              "apartmentName": "수원역푸르지오자이",
+              "buildYear": 2021,
+              "dongName": "고등동",
+              "jibun": "310",
+              "contractDate": "2026-12-22",
+              "priceManwon": 109500,
+              "areaSqm": 84.99,
+              "floor": 12
+            },
             {
               "apartmentName": "수원역푸르지오자이",
               "buildYear": 2021,
@@ -4535,36 +4545,26 @@
               "priceManwon": 100800,
               "areaSqm": 84.99,
               "floor": 8
-            },
-            {
-              "apartmentName": "수원역푸르지오자이",
-              "buildYear": 2021,
-              "dongName": "고등동",
-              "jibun": "310",
-              "contractDate": "2026-12-08",
-              "priceManwon": 95000,
-              "areaSqm": 84.99,
-              "floor": 2
             }
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 35,
+            "score": 37,
             "observedMonths": 36,
             "periodStart": "2024-01-02",
-            "periodEnd": "2026-12-19",
-            "transactionCount": 150,
+            "periodEnd": "2026-12-22",
+            "transactionCount": 151,
             "baselineSampleCount": 21,
             "recentSampleCount": 31,
             "baselineMedianPriceManwon": 84800,
-            "recentMedianPriceManwon": 96500,
-            "longTermChangePercent": 13.8,
-            "recentMomentumPercent": 12.2,
+            "recentMedianPriceManwon": 97000,
+            "longTermChangePercent": 14.4,
+            "recentMomentumPercent": 12.8,
             "confidence": "high"
           }
         }
       ],
-      "discoveryCount": 168
+      "discoveryCount": 169
     },
     {
       "id": "auto-41115-%ED%99%94%EC%84%9C%EB%8F%99%7C650%7C%ED%99%94%EC%84%9C%EC%A3%BC%EA%B3%B54%EB%8B%A8%EC%A7%80",
@@ -11157,7 +11157,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 48,
+            "score": 47,
             "observedMonths": 34,
             "periodStart": "2024-01-20",
             "periodEnd": "2026-11-14",
