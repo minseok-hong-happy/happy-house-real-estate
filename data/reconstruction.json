@@ -7,7 +7,7 @@
     "url": "https://www.data.go.kr/data/15160169/fileData.do"
   },
   "sync": {
-    "lastSuccessfulAt": "2026-12-28 22:53 KST",
+    "lastSuccessfulAt": "2026-12-29 22:17 KST",
     "message": ""
   },
   "geocoding": {
@@ -2896,7 +2896,7 @@
         "buildYear": 1983,
         "dongName": "잠원동",
         "jibun": "55-12",
-        "contractDate": "2026-12-04",
+        "contractDate": "2026-12-07",
         "priceManwon": 216460,
         "areaSqm": 52.26,
         "floor": 8
@@ -2916,14 +2916,14 @@
           "minPriceManwon": 187119,
           "maxPriceManwon": 299000,
           "latestPriceManwon": 216460,
-          "latestContractDate": "2026-12-04",
+          "latestContractDate": "2026-12-07",
           "recentTransactions": [
             {
               "apartmentName": "신반포16",
               "buildYear": 1983,
               "dongName": "잠원동",
               "jibun": "55-12",
-              "contractDate": "2026-12-04",
+              "contractDate": "2026-12-07",
               "priceManwon": 216460,
               "areaSqm": 52.26,
               "floor": 8
