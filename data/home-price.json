@@ -14,16 +14,16 @@
   },
   "sync": {
     "schedule": "매일 14:00 KST",
-    "lastSuccessfulAt": "2026-12-30 21:33 KST"
+    "lastSuccessfulAt": "2027-01-01 22:25 KST"
   },
   "recentTransactions": {
     "status": "ok",
     "message": "",
-    "periodLabel": "최근 3개월 계약일 기준 · 전용 59㎡형 · 16건",
+    "periodLabel": "최근 3개월 계약일 기준 · 전용 59㎡형 · 7건",
     "summary": {
-      "count": 16,
-      "averagePriceManwon": 87194,
-      "minPriceManwon": 80000,
+      "count": 7,
+      "averagePriceManwon": 88686,
+      "minPriceManwon": 85000,
       "maxPriceManwon": 92000,
       "latestPriceManwon": 90000
     },
@@ -32,9 +32,9 @@
         "areaTypeSqm": 59,
         "areaLabel": "전용 59㎡ · 약 18평",
         "representativeAreaSqm": 59.91,
-        "count": 16,
-        "averagePriceManwon": 87194,
-        "minPriceManwon": 80000,
+        "count": 7,
+        "averagePriceManwon": 88686,
+        "minPriceManwon": 85000,
         "maxPriceManwon": 92000,
         "latestPriceManwon": 90000,
         "latestContractDate": "2026-12-11",
@@ -141,96 +141,6 @@
         "contractDate": "2026-11-02",
         "priceManwon": 89600,
         "areaSqm": 59.88,
-        "floor": 4
-      },
-      {
-        "apartmentName": "힐스테이트푸르지오수원",
-        "buildYear": 2023,
-        "dongName": "매교동",
-        "jibun": "292",
-        "contractDate": "2026-10-31",
-        "priceManwon": 88800,
-        "areaSqm": 59.88,
-        "floor": 5
-      },
-      {
-        "apartmentName": "힐스테이트푸르지오수원",
-        "buildYear": 2023,
-        "dongName": "매교동",
-        "jibun": "292",
-        "contractDate": "2026-10-31",
-        "priceManwon": 91000,
-        "areaSqm": 59.88,
-        "floor": 10
-      },
-      {
-        "apartmentName": "힐스테이트푸르지오수원",
-        "buildYear": 2023,
-        "dongName": "매교동",
-        "jibun": "292",
-        "contractDate": "2026-10-24",
-        "priceManwon": 87000,
-        "areaSqm": 59.88,
-        "floor": 15
-      },
-      {
-        "apartmentName": "힐스테이트푸르지오수원",
-        "buildYear": 2023,
-        "dongName": "매교동",
-        "jibun": "292",
-        "contractDate": "2026-10-23",
-        "priceManwon": 88500,
-        "areaSqm": 59.95,
-        "floor": 7
-      },
-      {
-        "apartmentName": "힐스테이트푸르지오수원",
-        "buildYear": 2023,
-        "dongName": "매교동",
-        "jibun": "292",
-        "contractDate": "2026-10-23",
-        "priceManwon": 86500,
-        "areaSqm": 59.88,
-        "floor": 3
-      },
-      {
-        "apartmentName": "힐스테이트푸르지오수원",
-        "buildYear": 2023,
-        "dongName": "매교동",
-        "jibun": "292",
-        "contractDate": "2026-10-17",
-        "priceManwon": 84700,
-        "areaSqm": 59.95,
-        "floor": 4
-      },
-      {
-        "apartmentName": "힐스테이트푸르지오수원",
-        "buildYear": 2023,
-        "dongName": "매교동",
-        "jibun": "292",
-        "contractDate": "2026-10-16",
-        "priceManwon": 83500,
-        "areaSqm": 59.95,
-        "floor": 2
-      },
-      {
-        "apartmentName": "힐스테이트푸르지오수원",
-        "buildYear": 2023,
-        "dongName": "매교동",
-        "jibun": "292",
-        "contractDate": "2026-10-15",
-        "priceManwon": 80000,
-        "areaSqm": 59.88,
-        "floor": 1
-      },
-      {
-        "apartmentName": "힐스테이트푸르지오수원",
-        "buildYear": 2023,
-        "dongName": "매교동",
-        "jibun": "292",
-        "contractDate": "2026-10-01",
-        "priceManwon": 84300,
-        "areaSqm": 59.95,
         "floor": 4
       }
     ]
