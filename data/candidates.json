@@ -7,7 +7,7 @@
   },
   "sync": {
     "schedule": "매일 14:00 KST",
-    "lastSuccessfulAt": "2027-01-01 22:25 KST",
+    "lastSuccessfulAt": "2027-01-02 20:58 KST",
     "message": ""
   },
   "discovery": {
@@ -4293,6 +4293,153 @@
       "discoveryCount": 190
     },
     {
+      "id": "auto-41115-%ED%99%94%EC%84%9C%EB%8F%99%7C650%7C%ED%99%94%EC%84%9C%EC%A3%BC%EA%B3%B54%EB%8B%A8%EC%A7%80",
+      "name": "화서주공4단지",
+      "location": "수원시 팔달구 화서동",
+      "lawdCd": "41115",
+      "dongNames": [
+        "화서동"
+      ],
+      "jibun": "650",
+      "matchNames": [
+        "화서주공4단지"
+      ],
+      "exactName": true,
+      "discovered": true,
+      "completionYear": 1997,
+      "priceStatus": "ok",
+      "priceMessage": "",
+      "latestTransaction": {
+        "apartmentName": "화서주공4단지",
+        "buildYear": 1997,
+        "dongName": "화서동",
+        "jibun": "650",
+        "contractDate": "2026-12-28",
+        "priceManwon": 91500,
+        "areaSqm": 59.98,
+        "floor": 14
+      },
+      "areaPrices": [
+        {
+          "areaTypeSqm": 49,
+          "areaLabel": "전용 49㎡ · 약 15평",
+          "representativeAreaSqm": 49.99,
+          "count": 19,
+          "averagePriceManwon": 68718,
+          "minPriceManwon": 59000,
+          "maxPriceManwon": 79800,
+          "latestPriceManwon": 75000,
+          "latestContractDate": "2026-12-03",
+          "recentTransactions": [
+            {
+              "apartmentName": "화서주공4단지",
+              "buildYear": 1997,
+              "dongName": "화서동",
+              "jibun": "650",
+              "contractDate": "2026-12-03",
+              "priceManwon": 75000,
+              "areaSqm": 49.99,
+              "floor": 12
+            },
+            {
+              "apartmentName": "화서주공4단지",
+              "buildYear": 1997,
+              "dongName": "화서동",
+              "jibun": "650",
+              "contractDate": "2026-12-02",
+              "priceManwon": 79800,
+              "areaSqm": 49.99,
+              "floor": 14
+            },
+            {
+              "apartmentName": "화서주공4단지",
+              "buildYear": 1997,
+              "dongName": "화서동",
+              "jibun": "650",
+              "contractDate": "2026-09-23",
+              "priceManwon": 75000,
+              "areaSqm": 49.99,
+              "floor": 9
+            }
+          ],
+          "growthAnalysis": {
+            "status": "ok",
+            "score": 85,
+            "observedMonths": 34,
+            "periodStart": "2024-02-02",
+            "periodEnd": "2026-12-03",
+            "transactionCount": 61,
+            "baselineSampleCount": 9,
+            "recentSampleCount": 10,
+            "baselineMedianPriceManwon": 42500,
+            "recentMedianPriceManwon": 74375,
+            "longTermChangePercent": 75,
+            "recentMomentumPercent": 17.6,
+            "confidence": "high"
+          }
+        },
+        {
+          "areaTypeSqm": 59,
+          "areaLabel": "전용 59㎡ · 약 18평",
+          "representativeAreaSqm": 59.92,
+          "count": 65,
+          "averagePriceManwon": 81538,
+          "minPriceManwon": 55000,
+          "maxPriceManwon": 99000,
+          "latestPriceManwon": 91500,
+          "latestContractDate": "2026-12-28",
+          "recentTransactions": [
+            {
+              "apartmentName": "화서주공4단지",
+              "buildYear": 1997,
+              "dongName": "화서동",
+              "jibun": "650",
+              "contractDate": "2026-12-28",
+              "priceManwon": 91500,
+              "areaSqm": 59.98,
+              "floor": 14
+            },
+            {
+              "apartmentName": "화서주공4단지",
+              "buildYear": 1997,
+              "dongName": "화서동",
+              "jibun": "650",
+              "contractDate": "2026-11-25",
+              "priceManwon": 93000,
+              "areaSqm": 59.98,
+              "floor": 17
+            },
+            {
+              "apartmentName": "화서주공4단지",
+              "buildYear": 1997,
+              "dongName": "화서동",
+              "jibun": "650",
+              "contractDate": "2026-11-20",
+              "priceManwon": 88000,
+              "areaSqm": 59.98,
+              "floor": 16
+            }
+          ],
+          "growthAnalysis": {
+            "status": "ok",
+            "score": 79,
+            "observedMonths": 35,
+            "periodStart": "2024-02-05",
+            "periodEnd": "2026-12-28",
+            "transactionCount": 183,
+            "baselineSampleCount": 34,
+            "recentSampleCount": 32,
+            "baselineMedianPriceManwon": 53150,
+            "recentMedianPriceManwon": 85500,
+            "longTermChangePercent": 60.9,
+            "recentMomentumPercent": 11,
+            "confidence": "high"
+          }
+        }
+      ],
+      "discoveryCount": 65
+    },
+    {
       "id": "auto-41115-%EA%B3%A0%EB%93%B1%EB%8F%99%7C310%7C%EC%88%98%EC%9B%90%EC%97%AD%ED%91%B8%EB%A5%B4%EC%A7%80%EC%98%A4%EC%9E%90%EC%9D%B4",
       "name": "수원역푸르지오자이",
       "location": "수원시 팔달구 고등동",
@@ -4324,13 +4471,23 @@
           "areaTypeSqm": 52,
           "areaLabel": "전용 52㎡ · 약 16평",
           "representativeAreaSqm": 51.99,
-          "count": 2,
-          "averagePriceManwon": 61500,
+          "count": 3,
+          "averagePriceManwon": 61667,
           "minPriceManwon": 60000,
           "maxPriceManwon": 63000,
-          "latestPriceManwon": 60000,
-          "latestContractDate": "2026-12-15",
+          "latestPriceManwon": 62000,
+          "latestContractDate": "2026-12-19",
           "recentTransactions": [
+            {
+              "apartmentName": "수원역푸르지오자이",
+              "buildYear": 2021,
+              "dongName": "고등동",
+              "jibun": "310",
+              "contractDate": "2026-12-19",
+              "priceManwon": 62000,
+              "areaSqm": 51.99,
+              "floor": 8
+            },
             {
               "apartmentName": "수원역푸르지오자이",
               "buildYear": 2021,
@@ -4356,7 +4513,7 @@
             "status": "insufficient",
             "message": "비교 가능한 장기 거래가 부족합니다.",
             "observedMonths": 1,
-            "transactionCount": 2
+            "transactionCount": 3
           }
         },
         {
@@ -4421,13 +4578,23 @@
           "areaTypeSqm": 74,
           "areaLabel": "전용 74㎡ · 약 22평",
           "representativeAreaSqm": 74.98,
-          "count": 99,
-          "averagePriceManwon": 81130,
+          "count": 100,
+          "averagePriceManwon": 81154,
           "minPriceManwon": 69000,
           "maxPriceManwon": 96000,
-          "latestPriceManwon": 90000,
-          "latestContractDate": "2026-12-15",
+          "latestPriceManwon": 83500,
+          "latestContractDate": "2026-12-18",
           "recentTransactions": [
+            {
+              "apartmentName": "수원역푸르지오자이",
+              "buildYear": 2021,
+              "dongName": "고등동",
+              "jibun": "310",
+              "contractDate": "2026-12-18",
+              "priceManwon": 83500,
+              "areaSqm": 74.99,
+              "floor": 16
+            },
             {
               "apartmentName": "수원역푸르지오자이",
               "buildYear": 2021,
@@ -4447,16 +4614,6 @@
               "priceManwon": 86500,
               "areaSqm": 74.98,
               "floor": 4
-            },
-            {
-              "apartmentName": "수원역푸르지오자이",
-              "buildYear": 2021,
-              "dongName": "고등동",
-              "jibun": "310",
-              "contractDate": "2026-12-12",
-              "priceManwon": 89000,
-              "areaSqm": 74.98,
-              "floor": 5
             }
           ],
           "growthAnalysis": {
@@ -4464,8 +4621,8 @@
             "score": 34,
             "observedMonths": 34,
             "periodStart": "2024-02-14",
-            "periodEnd": "2026-12-15",
-            "transactionCount": 266,
+            "periodEnd": "2026-12-18",
+            "transactionCount": 267,
             "baselineSampleCount": 50,
             "recentSampleCount": 49,
             "baselineMedianPriceManwon": 74000,
@@ -4534,154 +4691,7 @@
           }
         }
       ],
-      "discoveryCount": 159
-    },
-    {
-      "id": "auto-41115-%ED%99%94%EC%84%9C%EB%8F%99%7C650%7C%ED%99%94%EC%84%9C%EC%A3%BC%EA%B3%B54%EB%8B%A8%EC%A7%80",
-      "name": "화서주공4단지",
-      "location": "수원시 팔달구 화서동",
-      "lawdCd": "41115",
-      "dongNames": [
-        "화서동"
-      ],
-      "jibun": "650",
-      "matchNames": [
-        "화서주공4단지"
-      ],
-      "exactName": true,
-      "discovered": true,
-      "completionYear": 1997,
-      "priceStatus": "ok",
-      "priceMessage": "",
-      "latestTransaction": {
-        "apartmentName": "화서주공4단지",
-        "buildYear": 1997,
-        "dongName": "화서동",
-        "jibun": "650",
-        "contractDate": "2026-12-03",
-        "priceManwon": 75000,
-        "areaSqm": 49.99,
-        "floor": 12
-      },
-      "areaPrices": [
-        {
-          "areaTypeSqm": 49,
-          "areaLabel": "전용 49㎡ · 약 15평",
-          "representativeAreaSqm": 49.99,
-          "count": 19,
-          "averagePriceManwon": 68718,
-          "minPriceManwon": 59000,
-          "maxPriceManwon": 79800,
-          "latestPriceManwon": 75000,
-          "latestContractDate": "2026-12-03",
-          "recentTransactions": [
-            {
-              "apartmentName": "화서주공4단지",
-              "buildYear": 1997,
-              "dongName": "화서동",
-              "jibun": "650",
-              "contractDate": "2026-12-03",
-              "priceManwon": 75000,
-              "areaSqm": 49.99,
-              "floor": 12
-            },
-            {
-              "apartmentName": "화서주공4단지",
-              "buildYear": 1997,
-              "dongName": "화서동",
-              "jibun": "650",
-              "contractDate": "2026-12-02",
-              "priceManwon": 79800,
-              "areaSqm": 49.99,
-              "floor": 14
-            },
-            {
-              "apartmentName": "화서주공4단지",
-              "buildYear": 1997,
-              "dongName": "화서동",
-              "jibun": "650",
-              "contractDate": "2026-09-23",
-              "priceManwon": 75000,
-              "areaSqm": 49.99,
-              "floor": 9
-            }
-          ],
-          "growthAnalysis": {
-            "status": "ok",
-            "score": 85,
-            "observedMonths": 34,
-            "periodStart": "2024-02-02",
-            "periodEnd": "2026-12-03",
-            "transactionCount": 61,
-            "baselineSampleCount": 9,
-            "recentSampleCount": 10,
-            "baselineMedianPriceManwon": 42500,
-            "recentMedianPriceManwon": 74375,
-            "longTermChangePercent": 75,
-            "recentMomentumPercent": 17.6,
-            "confidence": "high"
-          }
-        },
-        {
-          "areaTypeSqm": 59,
-          "areaLabel": "전용 59㎡ · 약 18평",
-          "representativeAreaSqm": 59.92,
-          "count": 64,
-          "averagePriceManwon": 81382,
-          "minPriceManwon": 55000,
-          "maxPriceManwon": 99000,
-          "latestPriceManwon": 93000,
-          "latestContractDate": "2026-11-25",
-          "recentTransactions": [
-            {
-              "apartmentName": "화서주공4단지",
-              "buildYear": 1997,
-              "dongName": "화서동",
-              "jibun": "650",
-              "contractDate": "2026-11-25",
-              "priceManwon": 93000,
-              "areaSqm": 59.98,
-              "floor": 17
-            },
-            {
-              "apartmentName": "화서주공4단지",
-              "buildYear": 1997,
-              "dongName": "화서동",
-              "jibun": "650",
-              "contractDate": "2026-11-20",
-              "priceManwon": 88000,
-              "areaSqm": 59.98,
-              "floor": 16
-            },
-            {
-              "apartmentName": "화서주공4단지",
-              "buildYear": 1997,
-              "dongName": "화서동",
-              "jibun": "650",
-              "contractDate": "2026-11-02",
-              "priceManwon": 85500,
-              "areaSqm": 59.98,
-              "floor": 5
-            }
-          ],
-          "growthAnalysis": {
-            "status": "ok",
-            "score": 82,
-            "observedMonths": 34,
-            "periodStart": "2024-02-05",
-            "periodEnd": "2026-11-25",
-            "transactionCount": 182,
-            "baselineSampleCount": 34,
-            "recentSampleCount": 37,
-            "baselineMedianPriceManwon": 53150,
-            "recentMedianPriceManwon": 85500,
-            "longTermChangePercent": 60.9,
-            "recentMomentumPercent": 12.6,
-            "confidence": "high"
-          }
-        }
-      ],
-      "discoveryCount": 64
+      "discoveryCount": 60
     },
     {
       "id": "auto-41115-%ED%99%94%EC%84%9C%EB%8F%99%7C761%7C%EC%88%98%EC%9B%90%ED%99%94%EC%84%9C%EC%97%AD%EB%8F%99%EB%AC%B8%EA%B5%BF%EB%AA%A8%EB%8B%9D%ED%9E%90",
@@ -8177,7 +8187,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 81,
+            "score": 82,
             "observedMonths": 34,
             "periodStart": "2024-02-02",
             "periodEnd": "2026-12-18",
@@ -14512,7 +14522,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 41,
+            "score": 42,
             "observedMonths": 34,
             "periodStart": "2024-02-14",
             "periodEnd": "2026-12-05",
@@ -14628,7 +14638,7 @@
           ],
           "growthAnalysis": {
             "status": "ok",
-            "score": 31,
+            "score": 32,
             "observedMonths": 31,
             "periodStart": "2024-04-24",
             "periodEnd": "2026-11-18",
